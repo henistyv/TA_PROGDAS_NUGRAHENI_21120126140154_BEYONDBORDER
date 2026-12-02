@@ -1,0 +1,48 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: Cormorant Garamond, Georgia;
+    color: #f8fafc;
+    min-height: 100vh;
+    background-color: #0b2545;
+    background-image:
+        radial-gradient(circle at 15% 15%, rgba(31,200,192,.22), transparent 45%),
+        radial-gradient(circle at 85% 85%, rgba(251,191,36,.15), transparent 45%);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+}
+.brand { font-size: 22px; font-weight: bold; color: #f8fafc; text-decoration: none; }
+.navbar nav a { color: #f8fafc; text-decoration: none; margin-left: 22px; font-size: 15px; }
+.navbar nav a:hover { color: #1fc8c0; }
+
+.isi { padding: 40px 8%; text-align: center; }
+.isi h1 { font-size: clamp(30px, 5vw, 48px); }
+.isi h1 em { font-style: normal; color: #1fc8c0; }
+.isi > p { color: #cbd5e1; margin-top: 10px; }
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 800px;
+    margin: 40px auto 0;
+}
+.menu-kartu {
+    display: block;
+    background: #13315c;
+    border: 1px solid #1e4a85;
+    border-radius: 18px;
+    padding: 28px 20px;
+    text-decoration: none;
+    color: #f8fafc;
+    transition: transform .3s;
+}
+.menu-kartu:hover { transform: translateY(-6px); border-color: #1fc8c0; }
+.menu-kartu span { font-size: 44px; }
+.menu-kartu h3 { margin: 10px 0 5px; }
+.menu-kartu p { font-size: 14px; color: #94a3b8; }
